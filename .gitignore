@@ -1,0 +1,6 @@
+# APKs go in GitHub Releases, not in git (GitHub rejects files over 100 MB)
+*.apk
+*.aab
+.vercel
+.DS_Store
+Thumbs.db
