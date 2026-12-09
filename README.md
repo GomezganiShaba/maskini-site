@@ -2,7 +2,7 @@
 
 Download page for **Maskini**, served at <https://maskin.gomezganishaba.me>.
 
-Plain static HTML/CSS/JS: no build step, no dependencies. Vercel serves it as is.
+
 
 ```
 index.html        the page
